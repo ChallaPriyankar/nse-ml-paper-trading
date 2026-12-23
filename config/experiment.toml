@@ -1,0 +1,18 @@
+[experiment]
+benchmark = "NIFTY_50_TRI"
+starting_cash_paise = 1000000
+forward_duration_months = 1
+timezone = "Asia/Kolkata"
+
+[research]
+universe_groups = ["NIFTY_50", "NIFTY_NEXT_50_SELECTED"]
+prediction_horizon_sessions = 5
+monte_carlo_paths = 10000
+random_seed = 20261201
+
+[risk]
+max_positions = 3
+max_allocation_bps = 3500
+minimum_cash_bps = 1000
+planned_trade_risk_bps = 100
+entry_pause_drawdown_bps = 500

@@ -1,0 +1,47 @@
+# Local market data, ledgers, reports and logs
+/data/
+*.log
+*.sqlite*
+*.db
+*.db-*
+*.csv
+*.parquet
+*.pkl
+*.joblib
+
+# Private configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.pfx
+credentials*.json
+secrets.*
+config/*.local.*
+
+# Python environments, tests and builds
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.tox/
+build/
+dist/
+*.egg-info/
+
+# Editors and temporary files
+.idea/
+.vscode/
+*.swp
+*.tmp
+*~
+.DS_Store
+Thumbs.db
